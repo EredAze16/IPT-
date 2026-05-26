@@ -1,0 +1,190 @@
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  width: 250px;
+  background: #222831; /* Your requested color */html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar Container */
+.sidebar {
+  width: 250px;
+  background: #3F72AF; 
+  color: #FFFFFF;
+  padding: 40px 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  border-right: 1px solid rgba(0,0,0,0.1);
+}
+
+.sidebar-title {
+  margin-bottom: 40px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  color: #DBE2EF;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Nav Links Centered with Icons */
+.nav-link {
+  color: #DBE2EF;
+  text-decoration: none;
+  padding: 20px 10px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.nav-icon {
+  font-size: 32px !important;
+  margin-bottom: 8px;
+}
+
+.nav-link span {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Hover & Active States */
+.nav-link:hover {
+  background: rgba(219, 226, 239, 0.1);
+  color: #FFFFFF;
+  transform: translateY(-3px);
+}
+
+.nav-link.active {
+  background: #DBE2EF; 
+  color: #3F72AF; /* Contrast text for active state */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Main Content Area */
+.content {
+  flex: 1;
+  background: #F9F7F7;
+  min-width: 0;
+}
+
+/* Home Centering */
+.home-center {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+  color: #40513B;      /* Darker text for contrast */
+  padding: 30px 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers items horizontally */
+  border-right: 1px solid rgba(0,0,0,0.05);
+}
+
+.sidebar-title {
+  margin: 0 0 30px 0;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+  color: #40513B;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.nav-link {
+  color: #40513B;
+  text-decoration: none;
+  padding: 15px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column; /* Stacks Icon on top of Text */
+  align-items: center;    /* Centers text and icon */
+  justify-content: center;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.nav-icon {
+  margin-bottom: 8px;
+  font-size: 28px !important; /* Makes icons slightly larger */
+}
+
+.nav-link:hover {
+  background: #EBE5C2; /* Your second requested color */
+  transform: translateY(-2px);
+}
+
+.nav-link.active {
+  background: #EBE5C2; /* Active state uses the lighter color */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-weight: 700;
+}
+
+/* Content Area */
+.content {
+  flex: 1;
+  padding: 20px;
+  box-sizing: border-box;
+  background: #fdfdfd;
+  min-width: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .app-shell {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+  }
+  .sidebar-nav {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .logout-btn:hover {
+  background-color: rgba(255, 0, 0, 0.1); /* Light red tint on hover */
+  color: #d32f2f; /* Material Red */
+}
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "40420230",
+    "firstName": "Ma. Danilou",
+    "lastName": "Paculan",
+    "middleName": "-",
+    "course": "CS",
+    "year": "2",
+    "photo": "1775916431260-279229561_723907045284891_3830696451053727535_n.jpg"
+  },
+  {
+    "id": "55",
+    "firstName": "Yliana Skye",
+    "lastName": "Domingo",
+    "middleName": "Orines",
+    "course": "BSCS",
+    "year": "1",
+    "photo": "1776324608087-aaa5d9ca-bd2a-43e3-9130-cc09615d4dfa.jpg"
+  },
+  {
+    "id": "43",
+    "firstName": "Mark Lester",
+    "lastName": "Mayoya",
+    "middleName": "Navarro",
+    "course": "Archi",
+    "year": "2",
+    "photo": "1776071862035-eccc2387-4092-4efe-961e-254d1c4feec0.jpg"
+  },
+  {
+    "id": "40420231",
+    "firstName": "Ezekiel",
+    "lastName": "Tangonan",
+    "middleName": "Dela Cruz",
+    "course": "IT",
+    "year": "3",
+    "photo": "1775536428229-373447955_1590541378144172_7330666300942724622_n.jpg"
+  },
+  {
+    "id": "6767",
+    "firstName": "Ira Joana",
+    "middleName": "Arevallo",
+    "lastName": "Garingan",
+    "course": "Archi",
+    "year": "5",
+    "photo": "1776071895813-b1216613-f092-46aa-ba82-2537d7629607.jpg"
+  },
+  {
+    "id": "809",
+    "firstName": "Jodi Mariele",
+    "middleName": "Binlayan",
+    "lastName": "Buyayo",
+    "course": "ECE",
+    "year": "3",
+    "photo": "1776071952590-8eeccf5f-6ee2-4daa-9ef5-d70f94f4cfd7.jpg"
+  },
+  {
+    "id": "23",
+    "firstName": "Aivelle Zharina",
+    "middleName": "Navarro",
+    "lastName": "Birco",
+    "course": "Math",
+    "year": "1",
+    "photo": "1776072073099-Picapica-photostrip.jpg"
+  },
+  {
+    "id": "12",
+    "firstName": "Samantha",
+    "middleName": "F",
+    "lastName": "Miane",
+    "course": "LIS",
+    "year": "3",
+    "photo": "1776073368130-a6b432d8-cb1d-4388-abda-ef92759c4c39.jpg"
+  },
+  {
+    "id": "4564",
+    "firstName": "lol",
+    "middleName": "",
+    "lastName": "lol",
+    "course": "Archi",
+    "year": "3",
+    "photo": null
+  }
+]
